@@ -6,7 +6,7 @@
 
 [![FocusFlow AI 展示影片](https://yun0476190-dot.vedio/poster.jpg)](https://yun0476190-dot.vedio/)
 
-- 🎬 [看 32 秒展示影片](https://yun0476190-dot.github.io/)
+- 🎬 [看 32 秒展示影片](https://yun0476190-dot.vedio/)
 - 🚀 [開啟網站](https://focusflow-ai-kt8o.onrender.com)
 - 💻 [查看原始碼](https://github.com/yun0476190-dot/focusflow-ai)
 
