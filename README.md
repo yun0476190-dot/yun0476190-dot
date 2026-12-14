@@ -1,16 +1,13 @@
-## Hi there 👋
+# 嗨，歡迎來到我的 GitHub 👋
 
-<!--
-**yun0476190-dot/yun0476190-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## FocusFlow AI
 
-Here are some ideas to get you started:
+課程影片的 AI 問答平台。看影片卡住了就問 AI 助教，點一下出處，直接跳回老師講解的那一秒。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![FocusFlow AI 展示影片](https://yun0476190-dot.github.io/poster.jpg)](https://yun0476190-dot.github.io/)
+
+- 🎬 [看 32 秒展示影片](https://yun0476190-dot.github.io/)
+- 🚀 [開啟網站](https://focusflow-ai-kt8o.onrender.com)
+- 💻 [查看原始碼](https://github.com/yun0476190-dot/focusflow-ai)
+
+**使用技術**：React、Node.js、Express、MongoDB、Python、Gemini、LINE Messaging API
