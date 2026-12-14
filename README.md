@@ -1,4 +1,4 @@
-# 嗨，歡迎來到我的 GitHub 👋
+# 嗨，早安
 
 ## FocusFlow AI
 
